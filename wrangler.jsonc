@@ -1,0 +1,11 @@
+{
+  // Trang votuankiet.io.vn. Đẩy lên nhánh main là Cloudflare tự dựng và đưa lên.
+  "name": "kietportfolio",
+  "account_id": "16239575bef68d86da2cd635c9eb0958",
+  "compatibility_date": "2026-07-30",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [{ "pattern": "votuankiet.io.vn", "custom_domain": true }],
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}

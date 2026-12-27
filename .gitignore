@@ -1,7 +1,9 @@
-.codex/
-.DS_Store
-Thumbs.db
 node_modules/
 dist/
+.wrangler/
+.claude/
+.codex/
 .env
 .env.local
+.DS_Store
+Thumbs.db
